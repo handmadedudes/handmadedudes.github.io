@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Handmade Dudes – Blog</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #1d1f21;
+      --bg-card: #25282b;
+      --bg-nav: #16181a;
+      --beige: #eadcc7;
+      --beige-soft: #cbb89d;
+      --border: rgba(234, 220, 199, 0.22);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-dark);
+      color: var(--beige);
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: 1.2rem;
+      line-height: 1.65;
+    }
+
+    header {
+      background-color: var(--bg-dark);
+      text-align: center;
+      padding: 3rem 1.5rem 2.2rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .logo-wrap {
+      display: inline-block;
+      background-color: #f6f2eb;
+      padding: 0.65rem;
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45);
+      margin-bottom: 1.25rem;
+    }
+
+    .logo-wrap img {
+      display: block;
+      max-height: 190px;
+      max-width: 100%;
+      width: auto;
+      border-radius: 12px;
+    }
+
+    .brand-script {
+      font-family: "Great Vibes", cursive;
+      font-size: clamp(2.2rem, 5vw, 3.2rem);
+      color: var(--beige);
+      letter-spacing: 0.03em;
+      line-height: 1.1;
+      margin-bottom: 0.4rem;
+    }
+
+    header p {
+      color: var(--beige-soft);
+      max-width: 620px;
+      margin: 0 auto;
+      font-style: italic;
+    }
+
+    nav {
+      background-color: var(--bg-nav);
+      display: flex;
+      justify-content: center;
+      gap: 2.2rem;
+      padding: 0.95rem 1rem;
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav a {
+      color: var(--beige);
+      text-decoration: none;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      font-size: 0.9rem;
+      transition: color 0.2s ease;
+    }
+
+    nav a:hover {
+      color: #ffffff;
+    }
+
+    main {
+      max-width: 820px;
+      margin: 2.5rem auto;
+      padding: 0 1.25rem;
+      display: grid;
+      gap: 1.75rem;
+    }
+
+    article,
+    section {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 2rem;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+    }
+
+    .meta {
+      color: var(--beige-soft);
+      font-size: 0.95rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 0.5rem;
+    }
+
+    h1, h2 {
+      font-weight: 600;
+      color: var(--beige);
+      margin-bottom: 0.85rem;
+      letter-spacing: 0.02em;
+    }
+
+    h2 {
+      font-size: 1.85rem;
+    }
+
+    p + p {
+      margin-top: 0.85rem;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 1.25rem;
+      padding: 0.55rem 1.35rem;
+      color: var(--beige);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      text-decoration: none;
+      font-size: 1rem;
+      letter-spacing: 0.06em;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .btn:hover {
+      background-color: var(--beige);
+      color: var(--bg-dark);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--beige-soft);
+      font-size: 0.95rem;
+      padding: 2.2rem 1rem 3rem;
+      border-top: 1px solid var(--border);
+      margin-top: 3rem;
+    }
+        article a,
+    section a {
+      color: #e6dfd5;
+      text-decoration: underline;
+      text-decoration-color: rgba(230, 223, 213, 0.55);
+      text-underline-offset: 3px;
+      white-space: nowrap;
+    }
+
+    article a:visited,
+    section a:visited {
+      color: #d5cbbd;
+    }
+
+    article a:hover,
+    section a:hover {
+      color: #ffffff;
+      text-decoration-color: #ffffff;
+    }
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo-wrap">
+      <img src="Logo1.png" alt="handmadedudes Logo">
+    </div>
+    <div class="brand-script">Handmade Dudes</div>
+    <p>Willkommen auf meinem Blog – hier teile ich Projekte, Ideen und alles rund ums Selbermachen.</p>
+  </header>
+
+  <nav>
+    <a href="#beitraege">Beiträge</a>
+    <a href="#ueber-mich">Über mich</a>
+  </nav>
+      <section id="ueber-mich">
+      <div class="meta">Über mich · Meersburg am Bodensee</div>
+      <h2>Hallo, ich bin Elke – ein echtes Seekind hinter den Rahmen</h2>
+      <p>Geboren in Konstanz und aufgewachsen im wunderschönen Meersburg am Bodensee, steckt die Freude am Handarbeiten bei mir wohl einfach im Blut. Ob Häkeln, Weben, Origami, Töpfern, Zeichnen, Knüpfen oder Nähen – schon meine Oma hat mich damit angesteckt. Sie testet bis heute immer gern Neues aus, und ihre Strick- und Nähmaschine begleiten sie, seit ich denken kann.</p>
+      <p>Als ich mit meiner Großen schwanger war, zog meine erste eigene Nähmaschine ein. Erst entstanden Kleidung für sie, dann erste Versuche für mich, und irgendwann bin ich bei Taschen und Geldbeuteln hängengeblieben. Der Traum von einer Stickmaschine schlich sich schon früh ein – erfüllt habe ich ihn mir 2016: Mit dem Erbe meiner anderen Oma holte ich mir auf der IBO in Friedrichshafen meine <strong>Brother Innov-is 800E</strong>, die mich bis heute noch nie im Stich gelassen hat.</p>
+      <p>Von Anfang an war mir klar, dass ich meine eigenen Motive umsetzen möchte. Nach ersten Versuchen mit <em>Brother PE-Design Next</em> ging es mit <em>Ink/Stitch</em> so richtig los – angefangen ganz klassisch mit Anime-Motiven (One Piece) als Mugrug.</p>
+      <h3>Aus einem 10-Jahre-Traum wird Realität</h3>
+      <p>Der Wunsch nach etwas Eigenem war lange da, aber als Alleinerziehende war ein Gewerbe nebenher einfach nicht machbar. Durch meinen Partner – mit dem ich inzwischen unsere kleine Tochter habe – konnte ich mir diesen Traum endlich erfüllen. Im <strong>Mai 2026</strong> habe ich mein Gewerbe angemeldet, und <strong>2027</strong> starte ich nun richtig durch. Mit den handgezeichneten Portraits und 3D-Erinnerungsrahmen habe ich meine Richtung gefunden, ergänzt durch immer neue digitale Stickdateien im Shop unter <a href="https://www.handmade-dudes.de" target="_blank" rel="noopener noreferrer">www.handmade-dudes.de</a>.</p>
+      <h3>Warum eigentlich „Handmade Dudes“?</h3>
+      <p>Ganz einfach: Unser Familienname ist <strong>Dude</strong>, und wir sind alle handwerklich begeistert. Auch mein Partner strickt, häkelt, näht und hat inzwischen genauso viel Spaß am Erstellen von Stickdateien. Der Plan ist, dieses kleine Atelier Stück für Stück gemeinsam als Familie voranzubringen.</p>
+      <h3>Wenn die Maschine mal stillsteht</h3>
+      <p>Dann findet ihr mich meistens mit einer Tasse Kaffee oder heißer Schokolade – oder in der Küche. Ich backe wahnsinnig gerne, und vielleicht zieht hier auf dem Blog bald sogar eine kleine Kategorie ein, in der ich euch mit meiner Ankarsrum meine Lieblingsrezepte zeige.</p>
+      <p>Schön, dass du hier bist und ein Stück unseres Weges begleitest – mach es dir gemütlich, schau dich in Ruhe um, und wenn du eine eigene Erinnerung im Kopf hast, meld dich jederzeit gern.<br>Alles Liebe,<br><strong>Elke</strong></p>
+    </section>
+
+  <footer>
+    Handmade Dudes · GitHub Pages
+  </footer>
+</body>
+</html>
