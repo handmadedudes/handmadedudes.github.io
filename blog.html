@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Handmade Dudes · Blog-Übersicht</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .search-box {
+      width: 100%;
+      padding: 12px 16px;
+      margin-bottom: 1.5rem;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 8px;
+      color: inherit;
+      font-family: inherit;
+      font-size: 1rem;
+      box-sizing: border-box;
+    }
+    .search-box:focus {
+      outline: none;
+      border-color: rgba(255, 255, 255, 0.45);
+    }
+    .no-results {
+      display: none;
+      opacity: 0.75;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+  <div id="site-header"></div>
+  <script src="header.js"></script>
+
+  <main class="layout-grid">
+    <aside class="sidebar">
+      <div class="card profile-card">
+        <img src="bilder/logo/logo1.png" alt="Handmade Dudes Logo">
+        <h3>Handmade Dudes</h3>
+        <p>3D-Erinnerungsrahmen, Portraits, Stickdateien &amp; Rezepte aus Meersburg am Bodensee.</p>
+      </div>
+
+      <div class="card">
+        <h3>Kategorien</h3>
+        <ul class="categories-list">
+          <li><a href="blog.html">Blog <span class="badge">2</span></a></li>
+          <li><a href="galerie.html">Galerie <span class="badge">–</span></a></li>
+          <li><a href="ueber-mich.html">Über mich <span class="badge">–</span></a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <section class="posts-column">
+      <div class="card" style="margin-bottom: 1.5rem;">
+        <h2>Alle Blogbeiträge</h2>
+        <input
+          type="search"
+          id="blog-search"
+          class="search-box"
+          placeholder="Beiträge durchsuchen (z. B. Stickdateien, Portraits, Januar)..."
+          aria-label="Blogbeiträge durchsuchen"
+        >
+        <p id="no-results" class="no-results">Leider kein passender Beitrag gefunden.</p>
+      </div>
+
+      <div id="posts-list">
+        <article class="card post-card no-image">
+          <div>
+            <h2>Stickdateien, Lernhilfen und Portraits – wie im Atelier beides seinen Platz findet</h2>
+            <div class="post-meta">
+              <span>2. Januar 2027</span>
+              <span>Atelier &amp; Stickerei</span>
+            </div>
+            <p>Im Atelier in Meersburg entstehen zwei Welten nebeneinander: Stücke zum Selbermachen wie Mini-Bilderrahmen, Schlüsselanhänger und 1×1-Rechenhilfen – und ganz persönliche Portraits für besondere Momente.</p>
+            <p><a href="beitrag/2027-02-01.html">Weiterlesen</a></p>
+          </div>
+        </article>
+
+        <article class="card post-card no-image">
+          <div>
+            <h2>Willkommen im Atelier – warum Erinnerungen Stich für Stich bleiben</h2>
+            <div class="post-meta">
+              <span>1. Januar 2027</span>
+              <span>Atelier &amp; Stickerei</span>
+            </div>
+            <p>Manche Momente sind zu wertvoll, um nur auf einem Display zu verschwinden. Wenn aus einem Foto, einer Handschrift oder einem besonderen Datum nach und nach ein Stickbild entsteht, wird aus Erinnerung etwas, das man anfassen kann.</p>
+            <p><a href="beitrag/2027-01-01.html">Beitrag lesen</a></p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="footer.js"></script>
+
+  <script>
+    const searchInput = document.getElementById('blog-search');
+    const articles = document.querySelectorAll('#posts-list article');
+    const noResults = document.getElementById('no-results');
+
+    searchInput.addEventListener('input', () => {
+      const query = searchInput.value.toLowerCase().trim();
+      let visibleCount = 0;
+
+      articles.forEach((article) => {
+        const text = article.textContent.toLowerCase();
+        const match = text.includes(query);
+        article.style.display = match ? '' : 'none';
+        if (match) visibleCount++;
+      });
+
+      noResults.style.display = visibleCount === 0 ? 'block' : 'none';
+    });
+  </script>
+</body>
+</html>
