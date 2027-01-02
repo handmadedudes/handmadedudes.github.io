@@ -279,11 +279,11 @@ section a:hover {
   margin: 0.35rem 0 0.75rem;
 }
 
-/* === Galerie-Raster === */
+/* === Galerie-Raster (Hochkant-freundlich) === */
 .galerie-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.75rem;
   margin-top: 1.5rem;
 }
 
@@ -298,15 +298,16 @@ section a:hover {
 .galerie-karte img {
   display: block;
   width: 100%;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 3 / 4;
   object-fit: cover;
 }
 
 .galerie-karte figcaption {
-  padding: 0.85rem 1rem;
+  padding: 0.95rem 1.1rem;
   font-size: 0.95rem;
   color: var(--beige);
 }
+
 
 /* === Footer === */
 footer {
