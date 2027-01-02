@@ -1,8 +1,6 @@
 document.getElementById('site-header').innerHTML = `
   <header>
-    <div class="logo-wrap">
-      <img src="Logo1.png" alt="Handmade Dudes Logo">
-    </div>
+    
     <div class="brand-script">Handmade Dudes</div>
     <p>Willkommen auf meinem Blog – hier teile ich Projekte, Ideen und alles rund ums Selbermachen.</p>
   </header>
