@@ -3,31 +3,51 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Handmade Dudes – Blog</title>
+  <title>Handmade Dudes · Blog</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-
 </head>
 <body>
-  <header>
-      <div id="site-header"></div>
+  <div id="site-header"></div>
   <script src="header.js"></script>
-  <nav>
-  <main id="beitraege">
-        <article>
-      <div class="meta">1. Januar 2027 · Atelier &amp; Stickerei</div>
-      <h2>Willkommen im Atelier – warum Erinnerungen Stich für Stich bleiben</h2>
-      <p>Manche Momente sind zu wertvoll, um nur auf einem Display zu verschwinden. Wenn aus einem Foto, einer Handschrift oder einem besonderen Datum nach und nach ein Stickbild entsteht, wird aus Erinnerung etwas, das man anfassen kann.</p>
-      <p>Auf diesem Blog entsteht gerade das ruhige Zuhause für <strong>Handmade Dudes</strong>. Hinter den Rahmen stecke ich: Mama eines Sternenkinds – mein Sohn wäre heute 15 Jahre alt –, einer 14-jährigen Teenie-Tochter und einer kleinen, 10 Monate alten Tochter. Zwischen dem ganz normalen Patchwork-Familienchaos versuche ich jeden Tag den Überblick zu behalten und meine Elternzeit dafür zu nutzen, mir nebenher mein eigenes kleines Gewerbe aufzubauen.</p>
-      <p>Genau diese eigene Geschichte ist der Grund, warum mir die <strong>3D-Portraits und Erinnerungsrahmen</strong> so wichtig sind: für Familien, Haustiere, Jubiläen, Geburten, Trauerfälle und Sternenkinder. Jede Datei zeichne ich von Hand am Grafiktablett nach – auf Wunsch inklusive Namen, Geburts-, Hochzeits- oder Sterbedaten. Und falls bei einem Sternenkind kein Foto vorhanden ist, gibt es behutsame Motiv-Alternativen. Das Schöne an der Tiefe der Rahmen: Zu Hause lassen sich später noch eigene Kleinigkeiten ergänzen.</p>
-      <p>Neben den großen Stücken gehören auch Schlüsselanhänger, Mini-Bilderrahmen und – für alle mit eigener Stickmaschine – Stickdateien zum Selbersticken dazu, darunter auch Lernhilfen wie das 1×1.</p>
-      <p>Mehr Einblicke, Motive und Dateien findet ihr im Shop unter <a href="https://www.handmade-dudes.de" target="_blank" rel="noopener noreferrer">www.handmade-dudes.de</a>. Hier im Blog nehme ich euch künftig mit hinter die Kulissen: Stoff- und Garnwahl, Tests am Rahmen, kleine Rückschläge und echte Werkstattmomente zwischen Baby-Schläfchen und Teenager-Alltag.</p>
-      <a class="btn" href="ueber-mich">Mehr über mich</a>
-    </article>
+
+  <main class="layout-grid" id="beitraege">
+    <aside class="sidebar">
+      <div class="card profile-card">
+        <img src="Logo1.png" alt="Handmade Dudes Logo">
+        <h3>Handmade Dudes</h3>
+        <p>3D-Erinnerungsrahmen, Portraits, Stickdateien &amp; Rezepte aus Meersburg am Bodensee.</p>
+      </div>
+
+      <div class="card">
+        <h3>Kategorien</h3>
+        <ul class="categories-list">
+          <li><a href="index.html#beitraege">Atelier &amp; Stickerei <span class="badge">1</span></a></li>
+          <li><a href="galerie.html">Galerie <span class="badge">–</span></a></li>
+          <li><a href="ueber-mich.html">Über mich <span class="badge">–</span></a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <section class="posts-column">
+      <article class="card post-card no-image">
+        <div>
+          <h2>Willkommen im Atelier – warum Erinnerungen Stich für Stich bleiben</h2>
+          <div class="post-meta">
+            <span>1. Januar 2027</span>
+            <span>Atelier &amp; Stickerei</span>
+          </div>
+          <p>Manche Momente sind zu wertvoll, um nur auf einem Display zu verschwinden. Wenn aus einem Foto, einer Handschrift oder einem besonderen Datum nach und nach ein Stickbild entsteht, wird aus Erinnerung etwas, das man anfassen kann.</p>
+          <p><a href="ueber-mich.html">Mehr über mich und das Atelier lesen</a></p>
+        </div>
+      </article>
+    </section>
+  </main>
+
   <footer>
-    Handmade Dudes · GitHub Pages
+    Handmade Dudes · Meersburg am Bodensee
   </footer>
 </body>
 </html>
