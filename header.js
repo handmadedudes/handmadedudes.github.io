@@ -8,7 +8,7 @@ document.getElementById('site-header').innerHTML = `
   </header>
 
   <nav aria-label="Hauptnavigation">
-    <a href="${base}index.html#beitraege">Blog</a>
+    <a href="${base}blog.html">Blog</a>
     <a href="${base}ueber-mich.html">Über mich</a>
     <a href="${base}galerie.html">Galerie</a>
     <a href="https://www.handmade-dudes.de" target="_blank" rel="noopener noreferrer">Shop</a>
